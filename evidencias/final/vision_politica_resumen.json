@@ -1,0 +1,16 @@
+{
+  "paridad_predicciones_vs_torchvision": 1.0,
+  "dif_max_confianza": 4.9e-05,
+  "umbral_material": 0.95,
+  "umbral_categoria": 0.8,
+  "prueba": {
+    "fotos": 380,
+    "responde_material": 281,
+    "responde_solo_contenedor": 87,
+    "pide_confirmacion": 12,
+    "cobertura_sin_preguntar": 0.9684,
+    "contenedor_correcto_en_respondidas": 0.9864,
+    "contenedor_correcto_si_responde_todo": 0.9842,
+    "cobertura_politica_avance2_solo_material": 0.7395
+  }
+}

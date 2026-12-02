@@ -1,0 +1,33 @@
+{
+  "arquitectura": "efficientnet_b0",
+  "formato": "onnx",
+  "clases": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "nombres": {
+    "cardboard": "cartón",
+    "glass": "vidrio",
+    "metal": "metal",
+    "paper": "papel",
+    "plastic": "plástico",
+    "trash": "basura no reciclable"
+  },
+  "umbral": 0.95,
+  "tam_entrada": 224,
+  "media": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "desv": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "umbral_categoria": 0.8
+}

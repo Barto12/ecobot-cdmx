@@ -1,0 +1,70 @@
+=== S01 Consulta por texto con seguimiento de contexto [OK]
+Usuario: hola
+EcoBot [reactiva · R2 estímulo social → respuesta fija (saludo)]: ¡Hola! Soy EcoBot CDMX. Te ayudo a separar tus residuos según la norma NADF-024. Pregúntame dónde va algo, qué día pasa el camión o dónde llevar electrónicos y aceite.
+Usuario: ¿dónde tiro las cáscaras de plátano?
+EcoBot [deliberativa · D6 residuo nombrado → base de conocimiento]: Cáscaras → ORGÁNICOS (contenedor verde). Se recoge martes, jueves y sábado. Escúrrelos bien y no los mezcles con bolsas, servilletas sucias ni otros materiales.
+Usuario: ¿y qué día pasan?
+EcoBot [deliberativa · D9 días (categoría tomada de: contexto)]: Orgánicos se recogen martes, jueves y sábado. Los días de recolección pueden variar por alcaldía y ruta; confirma con el servicio de limpia de tu colonia.
+Usuario: gracias
+EcoBot [reactiva · R2 estímulo social → respuesta fija (agradecimiento)]: ¡Con gusto! ¿Tienes otro residuo que quieras separar?
+
+=== S02 Foto con material seguro [OK]
+Usuario: (sin texto)  [foto: glass68.jpg]
+EcoBot [deliberativa · D3 material seguro → contenedor]: En la foto veo vidrio (99% de confianza). Vidrio → INORGÁNICOS RECICLABLES (contenedor gris). Se recoge lunes, miércoles, viernes y domingo. Entrégalos limpios y secos: enjuaga envases, aplasta botellas y cajas para que ocupen menos espacio.
+
+=== S03 Foto con material dudoso pero contenedor seguro [OK]
+Usuario: ¿dónde va?  [foto: plastic374.jpg]
+EcoBot [deliberativa · D4 material dudoso pero contenedor seguro → contenedor]: En la foto no distingo bien el material (podría ser plástico (58%) o vidrio (42%)), pero en cualquier caso va en INORGÁNICOS RECICLABLES (contenedor gris), con 100% de confianza. Se recoge lunes, miércoles, viernes y domingo. Entrégalos limpios y secos: enjuaga envases, aplasta botellas y cajas para que ocupen menos espacio. ⚠️ Si es una pila, batería, foco o aparato electrónico, no va aquí: es de manejo especial (Reciclatrón o centros de acopio).
+
+=== S04 Foto dudosa → pide confirmación → usuario confirma [OK]
+Usuario: (sin texto)  [foto: paper591.jpg]
+EcoBot [deliberativa · D1 evidencia insuficiente → pedir confirmación]: En la foto creo ver papel (48% de confianza), pero no estoy seguro; también podría ser basura no reciclable (31%), plástico (16%). ¿Me confirmas qué material es? Responde «sí» o escribe el material.
+Usuario: sí
+EcoBot [reactiva · R1 confirmación de foto dudosa]: Perfecto, lo tomo como papel. Papel → INORGÁNICOS RECICLABLES (contenedor gris). Se recoge lunes, miércoles, viernes y domingo. Entrégalos limpios y secos: enjuaga envases, aplasta botellas y cajas para que ocupen menos espacio. Ojo: solo si está limpio y seco.
+
+=== S05 Foto dudosa → usuario corrige escribiendo el material [OK]
+Usuario: (sin texto)  [foto: paper591.jpg]
+EcoBot [deliberativa · D1 evidencia insuficiente → pedir confirmación]: En la foto creo ver papel (48% de confianza), pero no estoy seguro; también podría ser basura no reciclable (31%), plástico (16%). ¿Me confirmas qué material es? Responde «sí» o escribe el material.
+Usuario: es una lata
+EcoBot [deliberativa · D6 residuo nombrado → base de conocimiento]: Latas y metales → INORGÁNICOS RECICLABLES (contenedor gris). Se recoge lunes, miércoles, viernes y domingo. Entrégalos limpios y secos: enjuaga envases, aplasta botellas y cajas para que ocupen menos espacio.
+
+=== S06 Texto y foto coinciden [OK]
+Usuario: tengo una lata de refresco  [foto: metal332.jpg]
+EcoBot [deliberativa · D10 preparación]: Regla general: limpio, seco y separado. Enjuaga envases, aplasta botellas y cajas, escurre los orgánicos y no mezcles categorías en la misma bolsa.
+Para inorgánicos reciclables: Entrégalos limpios y secos: enjuaga envases, aplasta botellas y cajas para que ocupen menos espacio.
+(La foto coincide: veo metal.)
+
+=== S07 Conflicto texto-foto [OK]
+Usuario: ¿dónde va este unicel?  [foto: cardboard191.jpg]
+EcoBot [deliberativa · D7 conflicto texto-foto → prevalece el texto y se advierte]: Unicel → INORGÁNICOS NO RECICLABLES (contenedor naranja). Se recoge lunes, miércoles, viernes y domingo. Ciérralos en bolsa. Los residuos sanitarios conviene envolverlos para proteger al personal de limpia.
+Ojo: en la foto me parece cartón, que iría en inorgánicos reciclables (contenedor gris). Respondí según lo que escribiste; si la foto es la correcta, dímelo.
+
+=== S08 Pregunta de preparación sobre la foto [OK]
+Usuario: ¿cómo lo preparo?  [foto: cardboard191.jpg]
+EcoBot [deliberativa · D2 preparación sobre el objeto de la foto]: En la foto veo cartón (99%). Entrégalos limpios y secos: enjuaga envases, aplasta botellas y cajas para que ocupen menos espacio.
+
+=== S09 Residuo de manejo especial y programa [OK]
+Usuario: tengo una laptop vieja
+EcoBot [deliberativa · D6 residuo nombrado → base de conocimiento]: Electrónicos es un residuo de MANEJO ESPECIAL (contenedor café). No lo entregues al camión ordinario; llévalo a Reciclatrón de SEDEMA. Deben ir completos: no se reciben equipos desarmados, rotos o contaminados.
+Usuario: ¿y el reciclatrón?
+EcoBot [reactiva · R3 pregunta informativa → base de conocimiento (reciclatron)]: Reciclatrón: Programa de SEDEMA para entregar residuos electrónicos, eléctricos y pilas: jornadas itinerantes por alcaldía y puntos fijos en la Alameda Norte (Azcapotzalco) y en el Centro Deportivo Gral. Rodolfo Sánchez Taboada (Tlalpan). No recibe focos ahorradores, lámparas fluorescentes, cableado público, módems y equipos desarmados, rotos o contaminados. Próximas jornadas: la última jornada itinerante del calendario 2026 fue el 26 y 27 de noviembre en la UAM Iztapalapa; mientras se publica el calendario 2027, acude a los puntos fijos (confirma horarios en las redes de SEDEMA antes de ir).
+
+=== S10 Fuera de alcance repetido → menú de ayuda [OK]
+Usuario: ¿quién ganó el futbol?
+EcoBot [reactiva · R5 fuera de alcance → reformular]: No estoy seguro de haber entendido. Puedo decirte dónde va un residuo, qué día pasa el camión o dónde llevar electrónicos y aceite. ¿Me lo dices de otra forma?
+Usuario: cuéntame un chiste
+EcoBot [reactiva · R5 fuera de alcance repetido → menú de ayuda]: Puedo ayudarte con:
+  • Dónde va un residuo (ej. «¿dónde tiro las pilas?»)
+  • Días de recolección (ej. «¿qué día pasan los orgánicos?»)
+  • Colores de los contenedores
+  • Cómo preparar los reciclables
+  • Reciclatrón y Mercado de Trueque
+  • Qué dice la norma NADF-024
+
+=== S11 Pregunta inversa por color [OK]
+Usuario: ¿qué va en el bote naranja?
+EcoBot [deliberativa · D5 color → categoría (índice inverso)]: El contenedor NARANJA es para inorgánicos no reciclables: residuos de aprovechamiento limitado: residuos sanitarios, pañales, toallas sanitarias, papel higiénico, colillas, unicel, chicles, curitas, empaques metalizados y materiales contaminados. Recolección: lunes, miércoles, viernes y domingo.
+
+=== S12 Residuo sin entidad → pide foto o material [OK]
+Usuario: ¿dónde tiro esta cosa?
+EcoBot [deliberativa · D8 meta sin evidencia → pedir foto o material]: No tengo ese residuo en mi base o no lo reconocí. ¿Me mandas una foto o me dices de qué material es (plástico, vidrio, papel, cartón, metal…)?

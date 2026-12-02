@@ -1,0 +1,41 @@
+texto,intencion,prediccion,capa,solapa_entrenamiento
+buenas tardes ecobot,saludo,saludo,reactiva,True
+qué onda,saludo,saludo,reactiva,True
+muchas gracias por la info,agradecimiento,agradecimiento,reactiva,False
+vale gracias,agradecimiento,agradecimiento,reactiva,False
+nos vemos luego,despedida,despedida,reactiva,True
+chao,despedida,despedida,reactiva,True
+¿qué puedes hacer?,ayuda,ayuda,reactiva,True
+no sé cómo usarte,ayuda,fuera_de_alcance,reactiva,False
+¿dónde echo las cáscaras de naranja?,clasificar_residuo,colores,deliberativa,False
+tengo un frasco de mermelada vacío,clasificar_residuo,clasificar_residuo,deliberativa,False
+¿las colillas de cigarro en qué bote van?,clasificar_residuo,clasificar_residuo,deliberativa,False
+¿y el unicel de la comida?,clasificar_residuo,clasificar_residuo,deliberativa,False
+voy a tirar un celular viejo,clasificar_residuo,clasificar_residuo,deliberativa,False
+¿dónde van los medicamentos caducados?,clasificar_residuo,clasificar_residuo,deliberativa,False
+el aceite que sobró de freír,clasificar_residuo,clasificar_residuo,deliberativa,False
+una caja de cartón mojada,clasificar_residuo,preparacion,deliberativa,False
+pañales usados,clasificar_residuo,clasificar_residuo,deliberativa,False
+¿qué hago con las latas de cerveza?,clasificar_residuo,clasificar_residuo,deliberativa,False
+¿cuándo pasa el camión de la basura?,dias_recoleccion,dias_recoleccion,deliberativa,False
+¿qué días recogen los reciclables?,dias_recoleccion,dias_recoleccion,deliberativa,False
+¿el domingo se llevan orgánicos?,dias_recoleccion,fuera_de_alcance,reactiva,False
+¿de qué color es el bote de orgánicos?,colores,colores,deliberativa,True
+¿qué color le toca a los no reciclables?,colores,colores,deliberativa,False
+¿qué entra en los inorgánicos reciclables?,info_categoria,info_categoria,deliberativa,False
+¿qué son los residuos de manejo especial?,info_categoria,info_categoria,deliberativa,False
+¿tengo que enjuagar las botellas?,preparacion,preparacion,deliberativa,False
+¿cómo entrego el cartón?,preparacion,preparacion,deliberativa,True
+¿hay que aplastar las latas?,preparacion,preparacion,deliberativa,False
+¿dónde queda el reciclatrón?,reciclatron,reciclatron,reactiva,False
+¿el reciclatrón acepta refrigeradores?,reciclatron,reciclatron,reactiva,False
+¿cuándo es el próximo mercado de trueque?,mercado_trueque,mercado_trueque,reactiva,False
+¿qué me dan en el trueque por mis reciclables?,mercado_trueque,mercado_trueque,reactiva,False
+¿qué dice la norma de separación?,normativa,normativa,reactiva,False
+¿me multan si no separo la basura?,normativa,normativa,reactiva,False
+¿es obligatorio separar los residuos?,normativa,normativa,reactiva,False
+¿quién ganó el partido de ayer?,fuera_de_alcance,fuera_de_alcance,reactiva,False
+recomiéndame una película,fuera_de_alcance,fuera_de_alcance,reactiva,False
+¿cuál es la capital de Francia?,fuera_de_alcance,fuera_de_alcance,reactiva,True
+¿cómo está el clima hoy?,fuera_de_alcance,fuera_de_alcance,reactiva,False
+dame una receta de pozole,fuera_de_alcance,fuera_de_alcance,reactiva,False

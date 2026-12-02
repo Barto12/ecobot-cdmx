@@ -1,0 +1,50 @@
+{
+  "particion_identica_avance2": true,
+  "experimento": "A_efficientnet_b0 (congelada + cabeza lineal)",
+  "C": 1.0,
+  "dim_caracteristicas": 1280,
+  "muestras_entrenamiento": 5304,
+  "segundos": 171.2,
+  "umbral_confianza": 0.95,
+  "validacion": {
+    "accuracy": 0.8813,
+    "precision_macro": 0.865,
+    "recall_macro": 0.843,
+    "f1_macro": 0.8515
+  },
+  "prueba_onnx": {
+    "accuracy": 0.8711,
+    "precision_macro": 0.8673,
+    "recall_macro": 0.8648,
+    "f1_macro": 0.8652
+  },
+  "prueba_onnx_sobre_umbral": {
+    "cobertura": 0.7395,
+    "accuracy": 0.9359
+  },
+  "dif_max_prob_onnx_vs_pytorch": 5.0961971282958984e-06,
+  "tamano_mb": {
+    "efficientnet_b0_onnx": 16.0,
+    "efficientnet_b0_fp32": 16.1,
+    "resnet50_fp32": 94.1
+  },
+  "parametros": {
+    "efficientnet_b0": 4015234,
+    "resnet50": 23520326
+  },
+  "latencia_cpu_ms_mediana_p95": {
+    "efficientnet_b0_pytorch": [
+      26.5,
+      32.7
+    ],
+    "efficientnet_b0_onnx": [
+      14.7,
+      19.3
+    ],
+    "resnet50_pytorch": [
+      78.3,
+      100.5
+    ]
+  },
+  "hilos_cpu": 2
+}

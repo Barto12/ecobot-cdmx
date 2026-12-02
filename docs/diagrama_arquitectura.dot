@@ -1,0 +1,35 @@
+digraph G {
+  rankdir=TB; bgcolor="white"; nodesep=0.3; ranksep=0.4;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, color="#90a4ae", fillcolor="#f5f7f8"];
+  edge [fontname="Helvetica", fontsize=9, color="#607d8b", fontcolor="#37474f"];
+  usuario [label="Usuario\n(navegador / celular)", shape=ellipse, fillcolor="#e8f5e9", color="#2e7d32"];
+  subgraph cluster_cloud { label="Streamlit Community Cloud (URL pública)  ·  alternativa: Google Colab + Cloudflare Tunnel"; fontname="Helvetica-Bold"; fontsize=11; style="rounded,dashed"; color="#2e7d32";
+    ui [label="Interfaz Streamlit (app.py)\nchat · foto/cámara · traza\nmonitoreo · acerca de", fillcolor="#e3f2fd", color="#1565c0"];
+    subgraph cluster_api { label="API REST Flask (api.py)"; fontname="Helvetica-Bold"; fontsize=10; style="rounded"; color="#1565c0";
+      rutas [label="/api/chat · /api/nlp/intencion\n/api/vision/clasificar · /api/salud\n/api/metricas · /api/sesion/reiniciar", fillcolor="#ffffff"];
+      mon [label="Monitoreo y errores\nrequest-id · latencias p50/p95\ncontadores · log", fillcolor="#fff8e1", color="#f9a825"];
+      ses [label="Sesiones\n(contexto por usuario, TTL 1 h)", fillcolor="#ffffff"];
+      subgraph cluster_ag { label="Agente híbrido (agente.py)"; fontname="Helvetica-Bold"; fontsize=10; style="rounded,filled"; fillcolor="#ede7f6"; color="#5e35b1";
+        per [label="Percepción", fillcolor="#ffffff"];
+        cre [label="Creencias\n(última categoría, foto pendiente,\nfallos seguidos)", fillcolor="#ffffff"];
+        rea [label="Capa reactiva\nR1–R5", fillcolor="#ffffff"];
+        del [label="Capa deliberativa\nD1–D12: fusión, contenedor,\nplan de información", fillcolor="#ffffff"];
+        acc [label="Acción: respuesta\n+ traza", fillcolor="#ffffff"];
+      }
+    }
+  }
+  nlp [label="Chatbot NLP\nNLTK + BoW + SVM lineal\n(13 intenciones) + entidades", fillcolor="#e0f2f1", color="#00695c"];
+  vis [label="Clasificador visual\nEfficientNet-B0 (ONNX Runtime)\n6 materiales → prob. por contenedor", fillcolor="#e0f2f1", color="#00695c"];
+  kb [label="Base de conocimiento\nNADF-024 v1.2\n33 residuos · 4 categorías\nprogramas SEDEMA", shape=cylinder, fillcolor="#fbe9e7", color="#bf360c"];
+  usuario -> ui [label="texto y/o foto"];
+  ui -> rutas [label="HTTP JSON / multipart"];
+  rutas -> ses; ses -> per;
+  per -> nlp [dir=both, label="texto ↔ intención,\nentidades"];
+  per -> vis [dir=both, label="imagen ↔ material,\nconfianzas"];
+  per -> cre -> rea; cre -> del;
+  rea -> acc; del -> acc;
+  del -> kb [dir=both, label="consulta"]; rea -> kb [style=dashed];
+  acc -> rutas [label="JSON: respuesta,\ncategoría, traza"];
+  rutas -> mon [style=dashed];
+  {rank=same; nlp; vis; kb;}
+}

@@ -1,0 +1,53 @@
+texto,intencion,origen,prediccion,capa
+¿dónde echo las bolsitas de té usadas?,clasificar_residuo,avance2_nueva,clasificar_residuo,deliberativa
+¿el bote de crema va en reciclables?,clasificar_residuo,avance2_nueva,clasificar_residuo,deliberativa
+"traigo un montón de vasos de unicel, ¿dónde van?",clasificar_residuo,avance2_nueva,clasificar_residuo,deliberativa
+¿esto que te mandé en la foto dónde va?,clasificar_residuo,avance2_nueva,clasificar_residuo,deliberativa
+¿los jueves pasan por la orgánica?,dias_recoleccion,avance2_nueva,dias_recoleccion,deliberativa
+¿cuándo se llevan el cartón?,dias_recoleccion,avance2_nueva,dias_recoleccion,deliberativa
+¿qué día es el de la basura inorgánica?,dias_recoleccion,avance2_nueva,dias_recoleccion,deliberativa
+¿pasan el domingo?,dias_recoleccion,avance2_nueva,dias_recoleccion,deliberativa
+¿qué tipo de cosas son orgánicas?,info_categoria,avance2_nueva,info_categoria,deliberativa
+¿qué entra en manejo especial?,info_categoria,avance2_nueva,info_categoria,deliberativa
+¿qué diferencia hay entre los inorgánicos reciclables y los no reciclables?,info_categoria,avance2_nueva,info_categoria,deliberativa
+¿qué son los voluminosos?,info_categoria,avance2_nueva,info_categoria,deliberativa
+¿el bote verde es para orgánicos?,colores,avance2_nueva,colores,deliberativa
+¿qué color corresponde al bote de lo no reciclable?,colores,avance2_nueva,colores,deliberativa
+¿los colores de los contenedores qué significan?,colores,avance2_nueva,colores,reactiva
+¿qué se pone en el café?,colores,avance2_nueva,clasificar_residuo,deliberativa
+¿hay que quitarle la tapa al garrafón?,preparacion,avance2_nueva,preparacion,deliberativa
+¿las latas se aplastan antes de entregarlas?,preparacion,avance2_nueva,preparacion,deliberativa
+¿tengo que limpiar los frascos?,preparacion,avance2_nueva,preparacion,deliberativa
+¿cómo dejo listo el tetrapak para reciclar?,preparacion,avance2_nueva,preparacion,deliberativa
+¿cuándo hay reciclatrón en la UAM?,reciclatron,avance2_nueva,reciclatron,reactiva
+¿dónde dejo una impresora vieja para reciclar?,reciclatron,avance2_nueva,clasificar_residuo,deliberativa
+¿el reciclatrón recibe celulares?,reciclatron,avance2_nueva,reciclatron,reactiva
+¿qué día es el reciclatrón de noviembre?,reciclatron,avance2_nueva,reciclatron,reactiva
+¿dónde es el próximo mercado de trueque?,mercado_trueque,avance2_nueva,mercado_trueque,reactiva
+¿me dan verduras si llevo reciclables?,mercado_trueque,avance2_nueva,mercado_trueque,reactiva
+¿cuántos kilos tengo que llevar al trueque?,mercado_trueque,avance2_nueva,mercado_trueque,reactiva
+¿qué cosas aceptan en el trueque?,mercado_trueque,avance2_nueva,mercado_trueque,reactiva
+¿qué pasa si mezclo la basura?,normativa,avance2_nueva,normativa,reactiva
+¿existe alguna norma para separar residuos?,normativa,avance2_nueva,normativa,reactiva
+¿es ley separar la basura en la ciudad?,normativa,avance2_nueva,normativa,reactiva
+¿me multan si no separo?,normativa,avance2_nueva,normativa,reactiva
+"buenas tardes, ¿qué tal?",saludo,avance2_nueva,saludo,reactiva
+qué onda bot,saludo,avance2_nueva,saludo,reactiva
+"hola, buenas noches",saludo,avance2_nueva,saludo,reactiva
+"holi, ¿qué tal?",saludo,avance2_nueva,saludo,reactiva
+"bueno, adiós",despedida,avance2_nueva,saludo,reactiva
+nos vemos mañana,despedida,avance2_nueva,despedida,reactiva
+"ya me voy, bye",despedida,avance2_nueva,despedida,reactiva
+"hasta luego, cuídate",despedida,avance2_nueva,despedida,reactiva
+muchas gracias por todo,agradecimiento,avance2_nueva,agradecimiento,reactiva
+"excelente, me sirvió",agradecimiento,avance2_nueva,agradecimiento,reactiva
+"va, mil gracias",agradecimiento,avance2_nueva,agradecimiento,reactiva
+"gracias, muy útil",agradecimiento,avance2_nueva,agradecimiento,reactiva
+¿qué cosas sabes?,ayuda,avance2_nueva,ayuda,reactiva
+¿cómo te pregunto?,ayuda,avance2_nueva,ayuda,reactiva
+dame opciones,ayuda,avance2_nueva,ayuda,reactiva
+¿me ayudas? no sé cómo usarte,ayuda,avance2_nueva,ayuda,reactiva
+¿dónde venden tacos buenos?,fuera_de_alcance,avance2_nueva,saludo,reactiva
+¿qué hora cierra el banco?,fuera_de_alcance,avance2_nueva,fuera_de_alcance,reactiva
+¿cómo está el tráfico?,fuera_de_alcance,avance2_nueva,fuera_de_alcance,reactiva
+dime un chiste de programadores,fuera_de_alcance,avance2_nueva,fuera_de_alcance,reactiva

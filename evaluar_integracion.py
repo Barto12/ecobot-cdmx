@@ -15,7 +15,7 @@ from pathlib import Path
 import pandas as pd
 from sklearn.metrics import accuracy_score
 
-from clasificador_imagen import A_RESIDUO, CLASES
+from materiales import A_RESIDUO, CLASES
 from ecobot import Contexto
 from ecobot_multimodal import EcoBotMultimodal
 

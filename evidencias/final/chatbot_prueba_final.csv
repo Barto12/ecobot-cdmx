@@ -1,0 +1,41 @@
+texto,intencion,prediccion,capa
+"buen día, bot",saludo,saludo,reactiva
+"holaaa, ¿cómo estás?",saludo,saludo,reactiva
+muchas gracias por la info,agradecimiento,agradecimiento,reactiva
+vale gracias,agradecimiento,agradecimiento,reactiva
+"me retiro, hasta pronto",despedida,despedida,reactiva
+ahí nos vidrios,despedida,clasificar_residuo,deliberativa
+¿en qué me puedes ayudar?,ayuda,ayuda,reactiva
+no sé cómo usarte,ayuda,fuera_de_alcance,reactiva
+¿dónde echo las cáscaras de naranja?,clasificar_residuo,clasificar_residuo,deliberativa
+tengo un frasco de mermelada vacío,clasificar_residuo,clasificar_residuo,deliberativa
+¿las colillas de cigarro en qué bote van?,clasificar_residuo,clasificar_residuo,deliberativa
+¿y el unicel de la comida?,clasificar_residuo,clasificar_residuo,deliberativa
+voy a tirar un celular viejo,clasificar_residuo,clasificar_residuo,deliberativa
+¿dónde van los medicamentos caducados?,clasificar_residuo,clasificar_residuo,deliberativa
+el aceite que sobró de freír,clasificar_residuo,clasificar_residuo,deliberativa
+una caja de cartón mojada,clasificar_residuo,preparacion,deliberativa
+pañales usados,clasificar_residuo,clasificar_residuo,deliberativa
+¿qué hago con las latas de cerveza?,clasificar_residuo,clasificar_residuo,deliberativa
+¿cuándo pasa el camión de la basura?,dias_recoleccion,dias_recoleccion,deliberativa
+¿qué días recogen los reciclables?,dias_recoleccion,dias_recoleccion,deliberativa
+¿el domingo se llevan orgánicos?,dias_recoleccion,fuera_de_alcance,reactiva
+¿los orgánicos van en el bote verde?,colores,preparacion,deliberativa
+¿qué color le toca a los no reciclables?,colores,colores,deliberativa
+¿qué entra en los inorgánicos reciclables?,info_categoria,info_categoria,deliberativa
+¿qué son los residuos de manejo especial?,info_categoria,info_categoria,deliberativa
+¿tengo que enjuagar las botellas?,preparacion,preparacion,deliberativa
+¿debo doblar las cajas antes de sacarlas?,preparacion,preparacion,deliberativa
+¿hay que aplastar las latas?,preparacion,preparacion,deliberativa
+¿dónde queda el reciclatrón?,reciclatron,reciclatron,reactiva
+¿el reciclatrón acepta refrigeradores?,reciclatron,reciclatron,reactiva
+¿cuándo es el próximo mercado de trueque?,mercado_trueque,mercado_trueque,reactiva
+¿qué me dan en el trueque por mis reciclables?,mercado_trueque,mercado_trueque,reactiva
+¿qué dice la norma de separación?,normativa,normativa,reactiva
+¿me multan si no separo la basura?,normativa,normativa,reactiva
+¿es obligatorio separar los residuos?,normativa,normativa,reactiva
+¿quién ganó el partido de ayer?,fuera_de_alcance,fuera_de_alcance,reactiva
+recomiéndame una película,fuera_de_alcance,fuera_de_alcance,reactiva
+¿cuánto cuesta un boleto de metro?,fuera_de_alcance,fuera_de_alcance,reactiva
+¿cómo está el clima hoy?,fuera_de_alcance,fuera_de_alcance,reactiva
+dame una receta de pozole,fuera_de_alcance,fuera_de_alcance,reactiva

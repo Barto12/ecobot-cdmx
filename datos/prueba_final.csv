@@ -1,0 +1,41 @@
+texto,intencion
+"buen día, bot",saludo
+"holaaa, ¿cómo estás?",saludo
+muchas gracias por la info,agradecimiento
+vale gracias,agradecimiento
+"me retiro, hasta pronto",despedida
+ahí nos vidrios,despedida
+¿en qué me puedes ayudar?,ayuda
+no sé cómo usarte,ayuda
+¿dónde echo las cáscaras de naranja?,clasificar_residuo
+tengo un frasco de mermelada vacío,clasificar_residuo
+¿las colillas de cigarro en qué bote van?,clasificar_residuo
+¿y el unicel de la comida?,clasificar_residuo
+voy a tirar un celular viejo,clasificar_residuo
+¿dónde van los medicamentos caducados?,clasificar_residuo
+el aceite que sobró de freír,clasificar_residuo
+una caja de cartón mojada,clasificar_residuo
+pañales usados,clasificar_residuo
+¿qué hago con las latas de cerveza?,clasificar_residuo
+¿cuándo pasa el camión de la basura?,dias_recoleccion
+¿qué días recogen los reciclables?,dias_recoleccion
+¿el domingo se llevan orgánicos?,dias_recoleccion
+¿los orgánicos van en el bote verde?,colores
+¿qué color le toca a los no reciclables?,colores
+¿qué entra en los inorgánicos reciclables?,info_categoria
+¿qué son los residuos de manejo especial?,info_categoria
+¿tengo que enjuagar las botellas?,preparacion
+¿debo doblar las cajas antes de sacarlas?,preparacion
+¿hay que aplastar las latas?,preparacion
+¿dónde queda el reciclatrón?,reciclatron
+¿el reciclatrón acepta refrigeradores?,reciclatron
+¿cuándo es el próximo mercado de trueque?,mercado_trueque
+¿qué me dan en el trueque por mis reciclables?,mercado_trueque
+¿qué dice la norma de separación?,normativa
+¿me multan si no separo la basura?,normativa
+¿es obligatorio separar los residuos?,normativa
+¿quién ganó el partido de ayer?,fuera_de_alcance
+recomiéndame una película,fuera_de_alcance
+¿cuánto cuesta un boleto de metro?,fuera_de_alcance
+¿cómo está el clima hoy?,fuera_de_alcance
+dame una receta de pozole,fuera_de_alcance

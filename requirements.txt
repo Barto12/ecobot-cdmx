@@ -1,9 +1,12 @@
+# Dependencias de la aplicación desplegada (Streamlit Community Cloud / Colab).
+# El entrenamiento usa requirements-entrenamiento.txt (PyTorch, timm).
+streamlit>=1.45
+flask>=3.0
+requests>=2.31
 nltk>=3.8
-scikit-learn>=1.3
+scikit-learn==1.9.1
+numpy>=2.0
+joblib>=1.3
+pillow>=10.0
+onnxruntime>=1.18
 pandas>=2.0
-joblib
-torch>=2.1
-torchvision>=0.16
-timm>=0.9
-pillow
-matplotlib

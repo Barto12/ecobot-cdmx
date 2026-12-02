@@ -1,0 +1,158 @@
+{
+  "pruebas_funcionales": {
+    "total": 27,
+    "ok": 27
+  },
+  "escenarios": {
+    "total": 12,
+    "ok": 12
+  },
+  "chatbot": {
+    "prueba_externa": {
+      "consultas": 57,
+      "accuracy": 0.9649,
+      "f1_macro": 0.9509,
+      "tasa_fuera_de_alcance_predicha": 0.0702,
+      "falsos_fuera_de_alcance": 1,
+      "latencia_ms_p50": 7.3,
+      "solapamiento_exacto_con_entrenamiento": 0,
+      "errores": [
+        {
+          "texto": "ok grax",
+          "intencion": "agradecimiento",
+          "prediccion": "fuera_de_alcance"
+        },
+        {
+          "texto": "¿Puedo tirar el aceite por el fregadero?",
+          "intencion": "clasificar_residuo",
+          "prediccion": "preparacion"
+        }
+      ]
+    },
+    "prueba_nueva": {
+      "consultas": 52,
+      "accuracy": 0.9231,
+      "f1_macro": 0.9253,
+      "tasa_fuera_de_alcance_predicha": 0.0577,
+      "falsos_fuera_de_alcance": 0,
+      "latencia_ms_p50": 6.7,
+      "solapamiento_exacto_con_entrenamiento": 0,
+      "errores": [
+        {
+          "texto": "¿qué se pone en el café?",
+          "intencion": "colores",
+          "prediccion": "clasificar_residuo"
+        },
+        {
+          "texto": "¿dónde dejo una impresora vieja para reciclar?",
+          "intencion": "reciclatron",
+          "prediccion": "clasificar_residuo"
+        },
+        {
+          "texto": "bueno, adiós",
+          "intencion": "despedida",
+          "prediccion": "saludo"
+        },
+        {
+          "texto": "¿dónde venden tacos buenos?",
+          "intencion": "fuera_de_alcance",
+          "prediccion": "saludo"
+        }
+      ]
+    },
+    "prueba_final": {
+      "consultas": 40,
+      "accuracy": 0.875,
+      "f1_macro": 0.8679,
+      "tasa_fuera_de_alcance_predicha": 0.175,
+      "falsos_fuera_de_alcance": 2,
+      "latencia_ms_p50": 6.5,
+      "solapamiento_exacto_con_entrenamiento": 0,
+      "errores": [
+        {
+          "texto": "ahí nos vidrios",
+          "intencion": "despedida",
+          "prediccion": "clasificar_residuo"
+        },
+        {
+          "texto": "no sé cómo usarte",
+          "intencion": "ayuda",
+          "prediccion": "fuera_de_alcance"
+        },
+        {
+          "texto": "una caja de cartón mojada",
+          "intencion": "clasificar_residuo",
+          "prediccion": "preparacion"
+        },
+        {
+          "texto": "¿el domingo se llevan orgánicos?",
+          "intencion": "dias_recoleccion",
+          "prediccion": "fuera_de_alcance"
+        },
+        {
+          "texto": "¿los orgánicos van en el bote verde?",
+          "intencion": "colores",
+          "prediccion": "preparacion"
+        }
+      ]
+    }
+  },
+  "extremo_a_extremo": {
+    "fotos": 380,
+    "responde_material": 281,
+    "responde_solo_contenedor": 87,
+    "pide_confirmacion": 12,
+    "contenedor_correcto_en_respondidas": 0.9864,
+    "errores_de_contenedor": 5,
+    "material_correcto": 0.8711,
+    "latencia_agente_ms_p50": 18.3,
+    "latencia_agente_ms_p95": 21.5
+  },
+  "desempeno": {
+    "texto_1_usuarios": {
+      "peticiones": 60,
+      "errores": 0,
+      "p50_ms": 8.9,
+      "p95_ms": 12.6,
+      "rendimiento_peticiones_s": 105.2
+    },
+    "texto_4_usuarios": {
+      "peticiones": 160,
+      "errores": 0,
+      "p50_ms": 48.4,
+      "p95_ms": 68.0,
+      "rendimiento_peticiones_s": 79.7
+    },
+    "texto_8_usuarios": {
+      "peticiones": 320,
+      "errores": 0,
+      "p50_ms": 108.3,
+      "p95_ms": 149.0,
+      "rendimiento_peticiones_s": 73.4
+    },
+    "foto_1_usuarios": {
+      "peticiones": 60,
+      "errores": 0,
+      "p50_ms": 15.9,
+      "p95_ms": 20.5,
+      "rendimiento_peticiones_s": 60.5
+    },
+    "foto_4_usuarios": {
+      "peticiones": 160,
+      "errores": 0,
+      "p50_ms": 58.8,
+      "p95_ms": 80.4,
+      "rendimiento_peticiones_s": 67.3
+    },
+    "foto_8_usuarios": {
+      "peticiones": 320,
+      "errores": 0,
+      "p50_ms": 112.1,
+      "p95_ms": 159.0,
+      "rendimiento_peticiones_s": 69.5
+    },
+    "memoria_maxima_proceso_mb": 480.8,
+    "nucleos_cpu": 2
+  },
+  "duracion_s": 24.5
+}

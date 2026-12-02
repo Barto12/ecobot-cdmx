@@ -1,0 +1,23 @@
+digraph F {
+  rankdir=TB; nodesep=0.25; ranksep=0.32; bgcolor=white;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, fillcolor="#ffffff", color="#90a4ae"];
+  edge [fontname="Helvetica", fontsize=9, color="#607d8b", fontcolor="#37474f"];
+  in [label="Turno: texto y/o foto + sesion_id", fillcolor="#e3f2fd", color="#1565c0"];
+  nlp [label="NLP: etapas NLTK → intención + confianza (top-3)\n→ entidades (residuo, categoría, color)", fillcolor="#e0f2f1", color="#00695c"];
+  vis [label="Visión (si hay foto): material, confianza,\ntop-3 y P(contenedor) = Σ P(materiales del contenedor)", fillcolor="#e0f2f1", color="#00695c"];
+  cre [label="Creencias de la sesión", fillcolor="#ede7f6", color="#5e35b1"];
+  r [label="¿Estímulo simple?\n«sí» a foto pendiente · saludo/gracias/adiós\nnorma · Reciclatrón · Mercado · ayuda", shape=diamond, style="filled", fillcolor="#f3e5f5", color="#5e35b1"];
+  rr [label="CAPA REACTIVA\nR1–R4: respuesta directa", fillcolor="#ede7f6", color="#5e35b1"];
+  d1 [label="¿Hay foto y el texto\nno nombra otro residuo?", shape=diamond, style="filled", fillcolor="#f3e5f5", color="#5e35b1"];
+  th [label="P(material) ≥ 0.95 → D3 material + contenedor\nP(contenedor) ≥ 0.80 → D4 solo contenedor\nninguno → D1 pide confirmación (top-3)"];
+  d2 [label="¿El texto nombra\nun residuo?", shape=diamond, style="filled", fillcolor="#f3e5f5", color="#5e35b1"];
+  fu [label="D6 base de conocimiento\n+ fusión con la foto:\ncoinciden → refuerza · conflicto → D7 prevalece\nel texto y advierte · foto dudosa → se ignora"];
+  ot [label="D5 color→categoría · D8 pedir foto/material\nD9–D12 días, preparación, categoría, color\n(categoría: residuo › texto › contexto)"];
+  fb [label="R5 fuera de alcance\n(2 seguidos → menú de ayuda)"];
+  out [label="Acción: respuesta NADF-024 + actualiza creencias\n+ traza (componente, entrada/salida, ms) → API → UI", fillcolor="#fbe9e7", color="#bf360c"];
+  in -> nlp; in -> vis; nlp -> cre; vis -> cre; cre -> r;
+  r -> rr [label="sí"]; r -> d1 [label="no"];
+  d1 -> th [label="sí"]; d1 -> d2 [label="no"];
+  d2 -> fu [label="sí"]; d2 -> ot [label="no"]; ot -> fb [label="sin regla", style=dashed];
+  rr -> out; th -> out; fu -> out; ot -> out; fb -> out;
+}

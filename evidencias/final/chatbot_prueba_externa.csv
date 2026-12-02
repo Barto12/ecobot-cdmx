@@ -1,0 +1,58 @@
+texto,intencion,origen,prediccion,capa
+Hola,saludo,avance1_conversaciones,saludo,reactiva
+¿Dónde tiro las cáscaras de plátano?,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+¿Y qué día pasan?,dias_recoleccion,avance1_conversaciones,dias_recoleccion,deliberativa
+Gracias,agradecimiento,avance1_conversaciones,agradecimiento,reactiva
+Buenas tardes,saludo,avance1_conversaciones,saludo,reactiva
+"Tengo pilas viejas y un celular que ya no sirve, ¿qué hago con ellos?",clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+¿Cuándo es el próximo Reciclatrón?,reciclatron,avance1_conversaciones,reciclatron,reactiva
+Adiós,despedida,avance1_conversaciones,despedida,reactiva
+¿La caja de pizza con grasa es reciclable?,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+¿Y el periódico?,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+¿De qué color es el contenedor de reciclables?,colores,avance1_conversaciones,colores,deliberativa
+¿Qué días pasa el camión de la basura?,dias_recoleccion,avance1_conversaciones,dias_recoleccion,deliberativa
+¿Qué va en los inorgánicos no reciclables?,info_categoria,avance1_conversaciones,info_categoria,deliberativa
+¿Los pañales?,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+¿Dónde tiro el aceite de cocina usado?,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+¿Qué es el Mercado de Trueque?,mercado_trueque,avance1_conversaciones,mercado_trueque,reactiva
+¿Hay que lavar las botellas antes de tirarlas?,preparacion,avance1_conversaciones,preparacion,deliberativa
+donde va la botela de bidrio,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+y las latas de atun,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+ok grax,agradecimiento,avance1_conversaciones,fuera_de_alcance,reactiva
+Quiero tirar algo,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+unas pilas,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+Gracias,agradecimiento,avance1_conversaciones,agradecimiento,reactiva
+¿Es obligatorio separar la basura?,normativa,avance1_conversaciones,normativa,reactiva
+¿Por qué separar si al final la revuelven?,normativa,avance1_conversaciones,normativa,reactiva
+Hasta luego,despedida,avance1_conversaciones,despedida,reactiva
+¿Cómo va a estar el clima mañana?,fuera_de_alcance,avance1_conversaciones,fuera_de_alcance,reactiva
+¿Quién ganó el partido de ayer?,fuera_de_alcance,avance1_conversaciones,fuera_de_alcance,reactiva
+ayuda,ayuda,avance1_conversaciones,ayuda,reactiva
+"Tengo un colchón viejo, ¿cómo me deshago de él?",clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+¿Y qué día pasan por los voluminosos?,dias_recoleccion,avance1_conversaciones,dias_recoleccion,deliberativa
+¿Dónde van las medicinas caducas y los focos ahorradores?,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+¿El Reciclatrón recibe focos?,reciclatron,avance1_conversaciones,reciclatron,reactiva
+"Perfecto, gracias",agradecimiento,avance1_conversaciones,agradecimiento,reactiva
+¿Dónde tiro una bolsa de plástico?,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+¿Y los residuos orgánicos qué incluyen?,info_categoria,avance1_conversaciones,info_categoria,deliberativa
+¿Se recicla el unicel?,clasificar_residuo,avance1_conversaciones,clasificar_residuo,deliberativa
+¿En qué bote van los huesos de pollo?,clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+¿Dónde pongo el cartón de huevo?,clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+las servilletas usadas a dónde van,clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+¿Qué día recogen la basura inorgánica?,dias_recoleccion,avance1_validacion,dias_recoleccion,deliberativa
+¿El vidrio roto se recicla?,clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+tengo una laptop vieja,clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+¿Las colillas de cigarro en qué contenedor?,clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+¿Qué hago con un refri que ya no sirve?,clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+¿Puedo tirar el aceite por el fregadero?,clasificar_residuo,avance1_validacion,preparacion,deliberativa
+¿A qué hora pasa el camión?,dias_recoleccion,avance1_validacion,dias_recoleccion,deliberativa
+¿Dónde queda el próximo mercado de trueque?,mercado_trueque,avance1_validacion,mercado_trueque,reactiva
+"buen día, tengo una duda",saludo,avance1_validacion,saludo,reactiva
+¿Qué contenedor es el naranja?,colores,avance1_validacion,colores,deliberativa
+¿Las bolsas de papitas se reciclan?,clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+¿Hay multa si no separo?,normativa,avance1_validacion,normativa,reactiva
+¿Dónde tiro el cubrebocas?,clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+¿Las cajas de leche son reciclables?,clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+"¿Qué onda con el reciclatrón, qué reciben?",reciclatron,avance1_validacion,reciclatron,reactiva
+"restos de jardín, ¿dónde van?",clasificar_residuo,avance1_validacion,clasificar_residuo,deliberativa
+¿Recomiéndame una película?,fuera_de_alcance,avance1_validacion,fuera_de_alcance,reactiva

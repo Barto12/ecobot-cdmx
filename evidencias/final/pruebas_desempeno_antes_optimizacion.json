@@ -1,0 +1,7 @@
+{"nota": "Primera ejecución de pruebas_finales.py, antes de compartir entre sesiones la base de conocimiento y los alias preprocesados (cada sesión nueva tardaba ~20 ms en crearse).",
+ "texto_1_usuarios": {"p50_ms": 33.0, "p95_ms": 50.1, "rendimiento_peticiones_s": 28.1},
+ "texto_4_usuarios": {"p50_ms": 152.6, "p95_ms": 180.3, "rendimiento_peticiones_s": 25.9},
+ "texto_8_usuarios": {"p50_ms": 317.2, "p95_ms": 360.8, "rendimiento_peticiones_s": 24.8},
+ "foto_1_usuarios": {"p50_ms": 40.4, "p95_ms": 50.7, "rendimiento_peticiones_s": 23.7},
+ "foto_4_usuarios": {"p50_ms": 176.8, "p95_ms": 212.1, "rendimiento_peticiones_s": 22.1},
+ "foto_8_usuarios": {"p50_ms": 363.5, "p95_ms": 424.2, "rendimiento_peticiones_s": 21.7}}

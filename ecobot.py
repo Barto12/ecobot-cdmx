@@ -33,7 +33,11 @@ RAIZ = Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd(
 # Recursos NLTK
 # --------------------------------------------------------------------------- #
 def asegurar_recursos_nltk() -> None:
-    """Descarga los recursos de NLTK que el bot necesita, solo si faltan."""
+    """Usa los recursos de NLTK incluidos en el repositorio (nltk_data/: stopwords y punkt_tab en
+    español) para que el despliegue no dependa de descargas; si faltan, los descarga."""
+    local = str(RAIZ / "nltk_data")
+    if local not in nltk.data.path:
+        nltk.data.path.insert(0, local)
     for recurso, ruta in [("stopwords", "corpora/stopwords"), ("punkt_tab", "tokenizers/punkt_tab")]:
         try:
             nltk.data.find(ruta)

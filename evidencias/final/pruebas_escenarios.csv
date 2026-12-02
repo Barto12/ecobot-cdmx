@@ -1,0 +1,13 @@
+escenario,turnos,reglas,resultado
+S01 Consulta por texto con seguimiento de contexto,4,R2 estímulo social → respuesta fija (saludo) → D6 residuo nombrado → base de conocimiento → D9 días (categoría tomada de: contexto) → R2 estímulo social → respuesta fija (agradecimiento),OK
+S02 Foto con material seguro,1,D3 material seguro → contenedor,OK
+S03 Foto con material dudoso pero contenedor seguro,1,D4 material dudoso pero contenedor seguro → contenedor,OK
+S04 Foto dudosa → pide confirmación → usuario confirma,2,D1 evidencia insuficiente → pedir confirmación → R1 confirmación de foto dudosa,OK
+S05 Foto dudosa → usuario corrige escribiendo el material,2,D1 evidencia insuficiente → pedir confirmación → D6 residuo nombrado → base de conocimiento,OK
+S06 Texto y foto coinciden,1,D10 preparación,OK
+S07 Conflicto texto-foto,1,D7 conflicto texto-foto → prevalece el texto y se advierte,OK
+S08 Pregunta de preparación sobre la foto,1,D2 preparación sobre el objeto de la foto,OK
+S09 Residuo de manejo especial y programa,2,D6 residuo nombrado → base de conocimiento → R3 pregunta informativa → base de conocimiento (reciclatron),OK
+S10 Fuera de alcance repetido → menú de ayuda,2,R5 fuera de alcance → reformular → R5 fuera de alcance repetido → menú de ayuda,OK
+S11 Pregunta inversa por color,1,D5 color → categoría (índice inverso),OK
+S12 Residuo sin entidad → pide foto o material,1,D8 meta sin evidencia → pedir foto o material,OK

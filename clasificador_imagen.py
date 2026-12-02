@@ -22,12 +22,7 @@ from PIL import Image
 from torch import nn
 from torchvision import transforms
 
-CLASES = ["cardboard", "glass", "metal", "paper", "plastic", "trash"]
-NOMBRE_ES = {"cardboard": "cartón", "glass": "vidrio", "metal": "metal", "paper": "papel",
-             "plastic": "plástico", "trash": "basura no reciclable"}
-# Material -> id de residuo en base_conocimiento.json (None = categoría genérica)
-A_RESIDUO = {"cardboard": "cartón", "glass": "vidrio", "metal": "latas y metales", "paper": "papel",
-             "plastic": "envases de plástico rígido", "trash": None}
+from materiales import A_RESIDUO, CLASES, NOMBRE_ES  # noqa: F401  (se reexportan)
 
 PESOS = {
     "efficientnet_b0": "https://github.com/huggingface/pytorch-image-models/releases/download/v0.1-weights/efficientnet_b0_ra-3dd342df.pth",

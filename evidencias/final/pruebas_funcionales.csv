@@ -1,0 +1,28 @@
+id,prueba,ruta,esperado,obtenido,resultado,detalle,latencia_ms
+F01,Salud del servicio y modelos cargados,GET /api/salud,200,200,OK,ok,0.2
+F02,Chat solo texto: clasificar residuo,POST /api/chat,200,200,OK,Pilas es un residuo de MANEJO ESPECIAL (contenedor café). No lo entregues al camión ordinario; llévalo a Recic,18.0
+F03,Contexto: «¿qué día pasan?» usa la categoría anterior,POST /api/chat,200,200,OK,Los residuos de manejo especial y voluminosos no se entregan en la recolección ordinaria. Llévalos a jornadas ,6.8
+F04,Chat solo foto (multipart),POST /api/chat,200,200,OK,"En la foto veo vidrio (99% de confianza). Vidrio → INORGÁNICOS RECICLABLES (contenedor gris). Se recoge lunes,",17.8
+F05,Chat solo foto (base64 en JSON),POST /api/chat,200,200,OK,"En la foto no distingo bien el material (podría ser plástico (58%) o vidrio (42%)), pero en cualquier caso va ",15.7
+F06,Foto PNG,POST /api/chat,200,200,OK,En la foto veo metal (100% de confianza). Latas y metales → INORGÁNICOS RECICLABLES (contenedor gris). Se reco,16.7
+F07,Texto + foto que coinciden,POST /api/chat,200,200,OK,"Vidrio → INORGÁNICOS RECICLABLES (contenedor gris). Se recoge lunes, miércoles, viernes y domingo. Entrégalos ",19.6
+F08,Texto + foto en conflicto: prevalece el texto y se advierte,POST /api/chat,200,200,OK,"Pañales → INORGÁNICOS NO RECICLABLES (contenedor naranja). Se recoge lunes, miércoles, viernes y domingo. Ciér",23.1
+F09,Pregunta de días sobre la foto,POST /api/chat,200,200,OK,"En la foto veo vidrio (99%). Inorgánicos reciclables se recogen lunes, miércoles, viernes y domingo. Los días ",21.1
+F10,Capa reactiva: saludo,POST /api/chat,200,200,OK,"¡Hola! Soy EcoBot CDMX. Te ayudo a separar tus residuos según la norma NADF-024. Pregúntame dónde va algo, qué",5.7
+F11,Capa reactiva: programa Reciclatrón,POST /api/chat,200,200,OK,"Reciclatrón: Programa de SEDEMA para entregar residuos electrónicos, eléctricos y pilas: jornadas itinerantes ",8.8
+F12,Fuera de alcance,POST /api/chat,200,200,OK,"No estoy seguro de haber entendido. Puedo decirte dónde va un residuo, qué día pasa el camión o dónde llevar e",5.6
+F13,Endpoint NLP con etapas de preprocesamiento,POST /api/nlp/intencion,200,200,OK,dias_recoleccion,6.0
+F14,Endpoint de visión,POST /api/vision/clasificar,200,200,OK,glass,14.4
+F15,Reiniciar sesión,POST /api/sesion/reiniciar,200,200,OK,,0.1
+F16,Métricas de monitoreo,GET /api/metricas,200,200,OK,,0.1
+E01,Sin texto ni imagen,POST /api/chat,400,400,OK,"Envía «texto», una imagen o ambos.",0.2
+E02,JSON mal formado,POST /api/chat,400,400,OK,El cuerpo debe ser un objeto JSON válido.,0.2
+E03,Base64 inválido,POST /api/chat,400,400,OK,imagen_base64 no es base64 válido.,0.1
+E04,Archivo que no es imagen,POST /api/chat,400,400,OK,"No pude leer la imagen; envía un JPG, PNG o WEBP.",20.8
+E05,Texto de más de 500 caracteres,POST /api/chat,400,400,OK,El texto supera 500 caracteres.,0.3
+E06,Tipo de dato incorrecto en «texto»,POST /api/chat,400,400,OK,El campo «texto» debe ser una cadena.,0.2
+E07,Imagen de más de 8 MB,POST /api/chat,413,413,OK,La imagen supera el límite de 8 MB.,0.2
+E08,Método no permitido,GET /api/chat,405,405,OK,Método no permitido en esta ruta.,0.1
+E09,Ruta inexistente,GET /api/no-existe,404,404,OK,Ruta no encontrada.,0.1
+E10,Visión sin imagen,POST /api/vision/clasificar,400,400,OK,Falta la imagen (campo «imagen» o «imagen_base64»).,0.2
+E11,Reiniciar sin sesion_id,POST /api/sesion/reiniciar,400,400,OK,Falta «sesion_id».,0.2

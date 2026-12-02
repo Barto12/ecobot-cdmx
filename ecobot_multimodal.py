@@ -15,9 +15,10 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-from clasificador_imagen import A_RESIDUO, NOMBRE_ES, ClasificadorResiduos
+from materiales import A_RESIDUO, NOMBRE_ES
 from clasificador_texto import INTENCION_FUERA, ClasificadorIntenciones
 from ecobot import RAIZ, EcoBot, preprocesar, quitar_acentos
+from vision import cargar_clasificador
 
 # Intenciones «débiles» que ceden ante un residuo mencionado o una foto.
 DEBILES = {"clasificar_residuo", INTENCION_FUERA, "info_categoria", "ayuda", "colores", "saludo"}
@@ -46,14 +47,17 @@ class TurnoMultimodal:
 @dataclass
 class EcoBotMultimodal(EcoBot):
     ruta_texto: str = str(RAIZ / "modelos" / "intenciones.joblib")
-    ruta_imagen: str = str(RAIZ / "modelos" / "clasificador_residuos.pt")
+    # Proyecto final: si existe el modelo ONNX (despliegue) se usa; si no, el .pt del Avance 2.
+    ruta_imagen: str = str(RAIZ / "modelos" / ("clasificador_residuos.onnx"
+                                               if (RAIZ / "modelos" / "clasificador_residuos.onnx").exists()
+                                               else "clasificador_residuos.pt"))
     turnos: list = field(default_factory=list)
     candidatos: list = field(default_factory=list)   # top-3 de la última foto dudosa
 
     def __post_init__(self) -> None:
         super().__post_init__()
         self.nlu = ClasificadorIntenciones.cargar(self.ruta_texto)
-        self.vision = ClasificadorResiduos(self.ruta_imagen)
+        self.vision = cargar_clasificador(self.ruta_imagen)
         self.por_id = {r["id"]: r for r in self.kb["residuos"]}
 
     # ------------------------------------------------------------------ #

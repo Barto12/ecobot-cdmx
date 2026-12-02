@@ -1,14 +1,17 @@
 {
   "metadatos": {
     "nombre": "Base de conocimiento EcoBot CDMX",
-    "version": "1.1",
-    "actualizada": "2026-11-07",
+    "version": "1.2",
+    "actualizada": "2026-12-02",
     "fuentes": [
       "Norma Ambiental NADF-024-AMBT-2013 (SEDEMA, Ciudad de México)",
       "Calendario 2026 de recolección diferenciada (Gobierno de la Ciudad de México, difusión en medios)",
       "Calendarios 2026 de Reciclatrón y Mercado de Trueque (SEDEMA)"
     ],
-    "aviso": "Los días de recolección pueden variar por alcaldía y ruta; confirma con el servicio de limpia de tu colonia."
+    "aviso": "Los días de recolección pueden variar por alcaldía y ruta; confirma con el servicio de limpia de tu colonia.",
+    "cambios": [
+      "v1.2 (2026-12-02): fechas de Reciclatrón y Mercado de Trueque actualizadas para diciembre de 2026; puntos fijos del Reciclatrón."
+    ]
   },
   "categorias": {
     "organico": {
@@ -464,15 +467,15 @@
   "programas": {
     "reciclatron": {
       "nombre": "Reciclatrón",
-      "descripcion": "Jornadas de SEDEMA para entregar residuos electrónicos, eléctricos y pilas. Hay jornadas itinerantes por alcaldía, un punto permanente y el Mega Reciclatrón en la UNAM.",
+      "descripcion": "Programa de SEDEMA para entregar residuos electrónicos, eléctricos y pilas: jornadas itinerantes por alcaldía y puntos fijos en la Alameda Norte (Azcapotzalco) y en el Centro Deportivo Gral. Rodolfo Sánchez Taboada (Tlalpan).",
       "no_recibe": "focos ahorradores, lámparas fluorescentes, cableado público, módems y equipos desarmados, rotos o contaminados",
-      "proxima": "12 y 13 de noviembre en la Universidad Iberoamericana Santa Fe; 21 de noviembre en Canal Nacional, Puente de Patos (Coyoacán); y 26 y 27 de noviembre en la UAM Iztapalapa (calendario 2026 de SEDEMA; confirma antes de acudir)"
+      "proxima": "la última jornada itinerante del calendario 2026 fue el 26 y 27 de noviembre en la UAM Iztapalapa; mientras se publica el calendario 2027, acude a los puntos fijos (confirma horarios en las redes de SEDEMA antes de ir)"
     },
     "mercado_trueque": {
       "nombre": "Mercado de Trueque",
       "descripcion": "Programa de SEDEMA donde cambias reciclables separados y limpios por puntos verdes canjeables por hortalizas, plantas y productos locales. Se pide llevar al menos 1 kg de material.",
       "recibe": "latas de aluminio y fierro, botellas de vidrio, PET y HDPE, papel, cartón, tetrapak, aceite de cocina usado y electrónicos",
-      "proximas": "8 de noviembre de 2026 en el Bosque de San Juan de Aragón y 13 de diciembre de 2026 en el Parque Tezozómoc (confirma antes de acudir)"
+      "proximas": "13 de diciembre de 2026 en el Parque Tezozómoc, de 8:00 a 13:00 horas; se realiza el segundo domingo de cada mes en sedes itinerantes (confirma antes de acudir)"
     }
   }
 }
